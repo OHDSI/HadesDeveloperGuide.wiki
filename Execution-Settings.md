@@ -1,4 +1,3 @@
-# Execution Settings
 
 Information about the database that holds the omop data is required in all OHDSI software. Aspects of the execution settings include (but are not limited to): connection details, cdm schema, vocabulary schema, write schema, the cohort table, the cdm version, the study name and the database id. This list can be extended to handle other important details of the execution. Providing a consensus input for the execution settings would provide users clear expectations on how to use a HADES function and provide developers a clear starting point for functions that enables connections using pipes. 
 

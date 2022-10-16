@@ -58,7 +58,7 @@ This is not interoperable outside of R.
 Resolving this issue is actually non-trivial without json schema usage. 
 For that reason the `jsonvalidate` package is desired which will resolve any ambiguity by formally using json schemas.
 
-## Reading JSON IO
+## Reading JSON
 
 Tables and data.frames should be serialised consistently across all packages.
 This is handled in ParallellLogger:

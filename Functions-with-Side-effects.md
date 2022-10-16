@@ -37,7 +37,7 @@ createMyTempTables <- function(connection, tablesToCreate) {
 }
 
 #' Creates temporary tables for use elsewhere
-# GOOD EXAMPLE
+# BETTER EXAMPLE
 createMyTempTables <- function(connection, tablesToCreate) {
     checkmate::assert_data_frame(tablesToCreate, ...)
     tablesToCreate$created <- FALSE

@@ -65,4 +65,4 @@ doThingsWithCreatedTables(createdTables)
 ```
 
 # Proposal:
-All exposed functions that produce side effects should return an invisible object (list, data.frame, string).
+Exposed functions that produce side effects should return an invisible object (list, data.frame, string) that describes what they do.

@@ -48,6 +48,10 @@ The following environment variables are exposed by HADES github actions configur
 
 Using R options to set these will go a long way to allowing isolated testing.
 
+### Designing tests for different platforms
+Tests can take long periods to run on full cdms - using small, Eunomia style CDMS is great, in most cases, for testing SQL syntax errors. The objective should be for tests to fail as fast as possible, long running jobs slows progress and hogs resources.
+However, testing on large synpuf datasets will give better coverage for more covariates and larger data frames.
+Depending on the package, it may be desirable to perform longer running tests prior to release.
 
 ## Test fixtures
 Using test fixtures (files you use for testing) within your testing framework should be stored in the `tests/testthat` directory rather than the `inst` folder of the package.

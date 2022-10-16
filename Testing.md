@@ -44,6 +44,10 @@ The following environment variables are exposed by HADES github actions configur
       CDM5_REDSHIFT_PASSWORD
       CDM5_REDSHIFT_SERVER
       CDM5_REDSHIFT_USER
+
+      CDM5_SPARK_USER
+      CDM5_SPARK_PASSWORD
+      CDM5_SPARK_CONNECTION_STRING
 ```
 
 Using R options to set these will go a long way to allowing isolated testing.

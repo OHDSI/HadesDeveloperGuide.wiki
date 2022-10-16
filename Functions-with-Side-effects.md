@@ -1,8 +1,6 @@
 As a general rule, across the OHDSI space, we would generally like to know what side effects are.
 In the programming space, a side-effect is some operation that is done by a function that is not returned.
-For example,
-
-Currently, we have not adopted any best practices across our packages for how this happens.
+Currently, we have not adopted any best practices across our packages for how this happens (and for most of our packages this happens a lot).
 
 Though not easy to generalise through an API it is possible to require that functions that act primarily for their side effects should do so in a way that actually provides meaningful information.
 This will significantly improve interoperability between packages as an input can be modified and piped in to other function calls in a manner that is understandable and consistent.
@@ -66,3 +64,5 @@ createdTables <- createMyTempTables(connection, tablesToCreate)
 doThingsWithCreatedTables(createdTables)
 ```
 
+# Proposal:
+All exposed functions that produce side effects should return an invisible object (list, data.frame, string).
